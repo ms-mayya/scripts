@@ -59,6 +59,5 @@ WantedBy=multi-user.target
 EOF
 
 systemctl daemon-reload
-systemctl enable corerad-mtu-sync
-systemctl restart corerad corerad-mtu-sync
+systemctl enable --now corerad-mtu-sync
 systemctl status corerad-mtu-sync
