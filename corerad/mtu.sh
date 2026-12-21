@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Usage: curl -fsSL <url> | bash -s -- [IFACE]
+# Usage: curl -fsSL https://raw.githubusercontent.com/ms-mayya/scripts/refs/heads/main/corerad/mtu.sh | bash -s -- [IFACE]
 set -euo pipefail
 
 IFACE="${1:-${IFACE:-eth0}}"
