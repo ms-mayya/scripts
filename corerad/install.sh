@@ -19,6 +19,7 @@ mkdir -p /etc/corerad
 name = "$IFACE"
 advertise = true
 preference = "high"
+mtu = 0
 
   [[interfaces.rdnss]]
 EOF
