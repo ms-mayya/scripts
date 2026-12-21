@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
+# Usage: curl -fsSL <url> | sudo bash -s -- [IFACE]
 set -euo pipefail
 
-IFACE="${IFACE:-eth0}"
+IFACE="${1:-${IFACE:-eth0}}"
 BIN=/usr/local/bin/corerad
 CONF=/etc/corerad/corerad.toml
 
