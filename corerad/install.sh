@@ -1,5 +1,17 @@
 #!/usr/bin/env bash
 # Usage: curl -fsSL https://raw.githubusercontent.com/ms-mayya/scripts/refs/heads/main/corerad/install.sh | bash -s -- [IFACE]
+
+# !!! block RA from itself
+# nano /etc/systemd/network/10-[IFACE].network
+# [Match]
+# Name=[IFACE]
+
+# [Network]
+# IPv6AcceptRA=yes
+
+# [IPv6AcceptRA]
+# RouterDenyList= # ip -6 -o addr show dev [IFACE] scope link | awk '{print $4}' | cut -d/ -f1
+
 set -euo pipefail
 
 IFACE="${1:-${IFACE:-eth0}}"
