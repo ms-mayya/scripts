@@ -46,5 +46,6 @@ WantedBy=multi-user.target
 EOF
 
 systemctl daemon-reload
-systemctl enable --now corerad
+systemctl enable corerad
+systemctl restart corerad
 systemctl status corerad
