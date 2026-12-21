@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Usage: curl -fsSL <url> | sudo bash -s -- [IFACE]
+# Usage: curl -fsSL <url> | bash -s -- [IFACE]
 set -euo pipefail
 
 IFACE="${1:-${IFACE:-eth0}}"
 CONF=/etc/corerad/corerad.toml
 
-[[ -e "$CONF" ]] || { echo "$CONF missing, run install-corerad.sh first" >&2; exit 1; }
+[[ -e "$CONF" ]] || { echo "$CONF missing, run corerad/install.sh first" >&2; exit 1; }
 
 SYNC_BIN=/usr/local/bin/corerad-mtu-sync.sh
 
